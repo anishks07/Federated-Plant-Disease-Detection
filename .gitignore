@@ -1,0 +1,60 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Project Specific - Large Data & Models
+# Ignore raw dataset
+plantvillage dataset/
+
+# Ignore distributed datasets in client/server folders
+**/dataset/
+
+# Ignore trained models and checkpoints
+*.keras
+*.h5
+**/Models/
+**/model_track/
+**/checkpoints/
+
+# Backups
+_backup/
+
+# Logs
+*.log
